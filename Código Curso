@@ -1,1 +1,219 @@
-ola
+1_Calculadora simple
+
+#Miguel Frias C.I: 32.896.578
+
+print("Calculadora simple")
+
+print("Opcion 1 Suma (+) ")
+print("Opcion 2 Resta (-) ")
+print("Opcion 3 Multiplicacion (*) ")
+print("Opcion 4 Division (/) ")
+print("Opcion 5 Salir ")
+
+Opcion = int(input("Por favor, indique el numero de la opcion a elegir "))
+
+if Opcion == 1:
+	Num1 = int(input("Eliga el primer numero a sumar "))
+	Num2 = int(input("Eliga el segundo numero a sumar "))
+	Resultado = Num1 + Num2
+	print("El resultado de la suma es ", Resultado)
+
+elif Opcion == 2:
+	Num1 = int(input("Eliga el primer numero a restar "))
+	Num2 = int(input("Eliga el segundo numero que restara "))
+	Resultado = Num1 - Num2
+	print("El resultado de la resta es ", Resultado)
+
+elif Opcion == 3:
+	Num1 = int(input("Eliga el primer numero a multiplicar "))
+	Num2 = int(input("Eliga el segundo numero a multiplicar "))
+	Resultado = Num1 * Num2
+	print("El resultado de la multiplicacion es ", Resultado)
+
+elif Opcion == 4:
+	Num1 = int(input("Eliga el primer numero a dividir "))
+	Num2 = int(input("Eliga el segundo numero que dividira "))
+	Resultado = Num1 / Num2
+	print("El resultado de la division es ", Resultado)
+
+elif Opcion == 5:
+	input('Presione enter para salir ')
+else:
+	print("opcion no valida")
+
+
+
+2_Area de un triángulo 
+
+#Miguel Frias C.I: 32.896.578
+
+print("     Area de un triangulo     ")
+
+Base = int(input("Por favor indique cuantos cm mide la base del triangulo:  "))
+
+Altura = int(input("Por favor, indique cuantos cm mide la altura del triangulo: "))
+
+Area = (Base * Altura) / 2
+
+print("El area de su triangulo es de ", Area,"cm")
+
+
+
+3_Conversion de temperatura 
+
+#Miguel Frias C.I: 32.896.578
+
+print("Conversion de temperatura")
+
+Celsius = int(input("Por favor indique los grados Celsius a convertir:  "))
+
+Fahrenheit = (Celsius * 9/5) + 32
+
+print(Celsius, "Grados celsius son ", Fahrenheit, "grados fahrenheit")
+
+
+
+4_Numero par o impar
+
+#Miguel Frias C.I: 32.896.578
+
+print("Numero par o impar")
+
+Numero = int(input("Escriba el numero para saber si es par o impar: "))
+
+if Numero % 2 == 0:
+	print("El numero es par")
+
+else:
+	print("El numero es impar")
+
+
+
+5_Mayor de dos numeros
+
+#Miguel Frias C.I: 32.896.578
+
+print("Calcular que numero es mayor")
+	
+Num1 = int(input("Por favor indique el primer numero: "))
+	
+Num2 = int(input("Por favor indique el segundo numero: "))
+	
+if Num1 > Num2:
+    print(Num1, "Es mayor que ", Num2)
+    
+elif Num1 < Num2:
+	print(Num1, "Es menor que ", Num2)
+	
+elif Num1 == Num2:
+	print(Num1, "Y", Num2, "son iguales")
+
+
+
+6_Año bisiesto
+
+#Miguel Frias C.I: 32.896.578
+
+print("Verificador de año bisiesto")
+
+Año = int(input("Por favor, escriba el año que quiere comprobar: "))
+
+if Año % 4 == 0 and Año % 100 != 0 or Año % 400 == 0:
+	print("Este año es bisiesto")
+	
+else:
+	print("Este año no es bisiesto")
+
+
+
+7_Calculadora de descuento
+
+#Miguel Frias C.I: 32.896.578
+
+print("Calculadora de descuento")
+	
+Precio = int(input("Indique el precio del producto: "))
+
+Descuento = int(input("Indique el descuento: "))
+
+if Descuento > 100 or Descuento < 0:
+	print("Descuento no valido")
+
+else:
+	Descuento = Precio * (Descuento / 100)
+	PrecioTtl = Precio - Descuento
+	print("El precio Final es de ", PrecioTtl)
+
+
+
+8_Indice de masa corporal (IMC)
+
+#Miguel Frias C.I: 32.896.578
+
+print("Calculadora de indice de masa corporal")
+
+Peso = int(input("Indique su peso: "))
+
+Altura = float(input("Indique su altura (Metros): "))
+
+IMC = Peso / (Altura ** 2)
+
+print("Tu indice de masa corporal es de ", IMC)
+
+
+
+9_Promedio de notas
+
+#Miguel Frias C.I: 32.896.578
+
+print("Promedio de notas")
+
+Nota1 = int(input("Escriba la primera nota en una escala del 1 al 20: "))
+
+if Nota1 > 20 or Nota1 < 0:
+	print("Error en la nota ")
+	
+Nota2 = int(input("Escriba la segunda nota en una escala del 1 al 20: "))
+
+if Nota2 > 20 or Nota2 < 0:
+	print("Error en la nota ")
+
+Nota3 = int(input("Escriba la tercera nota en una escala del 1 al 20: "))
+
+if Nota3 > 20 or Nota3 < 0:
+	print("Error en la nota ")
+
+Promedio = (Nota1 + Nota2 + Nota3) / 3
+
+print("Tu promedio de notas es de ", Promedio)
+
+
+
+10_Duracion en segundos
+
+#Miguel Frias C.I: 32.896.578
+
+print("Convertidor de horas y minutos a segundos")
+		
+Horas = int(input("Ingrese las hora que quiere calcular "))
+
+if Horas < 0:
+	print("Hora no valida ingrese la hora de nuevo ")
+
+Horas = Horas * 3600
+		
+Minutos = int(input("ingrese los minutos dentro de esa hora "))
+
+if Minutos >= 60 or Minutos < 0:
+	print("Minutos no validos ingrese los minutos de nuevo ")
+		
+Minutos = Minutos * 60
+	
+Segundos = int(input("Ingrese los segundos dentro de esa hora "))
+
+if Segundos >= 60 or  Segundos < 0:
+	print("Segundos no validos ingrese los segundos de nuevo ")
+			
+SegundosTtl = Horas + Minutos + Segundos
+		
+print("En total son ", SegundosTtl, "segundos")
