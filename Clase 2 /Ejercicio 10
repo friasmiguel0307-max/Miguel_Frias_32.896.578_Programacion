@@ -1,1 +1,26 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Convertidor de horas y minutos a segundos")
+		
+Horas = int(input("Ingrese las hora que quiere calcular "))
+
+if Horas < 0:
+	print("Hora no valida ingrese la hora de nuevo ")
+
+Horas = Horas * 3600
+		
+Minutos = int(input("ingrese los minutos dentro de esa hora "))
+
+if Minutos >= 60 or Minutos < 0:
+	print("Minutos no validos ingrese los minutos de nuevo ")
+		
+Minutos = Minutos * 60
+	
+Segundos = int(input("Ingrese los segundos dentro de esa hora "))
+
+if Segundos >= 60 or  Segundos < 0:
+	print("Segundos no validos ingrese los segundos de nuevo ")
+			
+SegundosTtl = Horas + Minutos + Segundos
+		
+print("En total son ", SegundosTtl, "segundos")
