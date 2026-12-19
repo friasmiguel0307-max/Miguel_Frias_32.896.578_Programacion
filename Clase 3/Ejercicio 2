@@ -1,1 +1,82 @@
+#Miguel Frias C.I: 32.896.578
+import random as r
 
+print("Juego de piedra papel o tijeras")
+print("¡El primero en llegar a 3 victorias gana!")
+Num_al = 0
+Tu = 0
+Victorias = 0
+Derrotas = 0
+while Victorias < 3 and Derrotas < 3:
+	
+	try:
+		Tu = int(input("Elige 1.Piedra, 2.Papel 3.Tijeras, elige 4 para ver tu puntaje y 5 para salir:"))
+	except Exception as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	
+	if Tu <= 3:
+		Num_al = r.randint(1, 3)
+	
+	if Tu == 1:
+		print("\nSacaste piedra")
+		if Num_al == 1:
+			print("El oponente saco piedra")
+			print("Empate, vuelve a jugar")
+		
+		elif Num_al == 2:
+			print("El oponente saco papel")
+			Derrotas += 1
+			print("¡Perdiste! llevas ", Derrotas, "Derrotas")
+		
+		elif Num_al == 3:
+			print("¡El oponente saco tijeras!")
+			Victorias += 1
+			print("¡Ganaste! llevas ", Victorias, "Victorias")
+	
+	elif Tu == 2:
+		print("\nSacaste papel")
+			
+		if Num_al == 1:
+			print("El oponente saco piedra")
+			Victorias += 1
+			print("¡Ganaste! llevas ", Victorias, "Victorias")
+			
+		elif Num_al == 2:
+			print("El oponente saco papel")
+			print("Empate, vuelve a jugar")
+				
+		elif Num_al == 3:
+			print("¡El oponente saco tijeras!")
+			Derrotas += 1
+			print("¡Perdiste! llevas ", Derrotas, "Derrotas")
+
+	elif Tu == 3:
+		print("\nSacaste tijera")
+			
+		if Num_al == 1:
+			print("El oponente saco piedra")
+			Derrotas += 1
+			print("¡Perdiste! llevas ", Derrotas, "Derrotas")
+			
+		elif Num_al == 2:
+			print("El oponente saco papel")
+			Victorias += 1
+			print("¡Ganaste! llevas ", Victorias, "Victorias")
+				
+		elif Num_al == 3:
+			print("¡El oponente saco tijeras!")
+			print("Empate, vuelve a jugar")
+
+	elif Tu == 4:
+		print("\nVictorias:", Victorias)
+		print("Derrotas: ", Derrotas)
+	
+	elif Tu == 5:
+		break
+
+if Victorias == 3:
+	print("\n¡Felicidades, ganaste el juego!")
+
+elif Derrotas == 3:
+	print("\n¡Perdiste, mejor suerte para la proxima")
