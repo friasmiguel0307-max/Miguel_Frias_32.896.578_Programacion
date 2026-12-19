@@ -5,3 +5,13 @@ print("Calcular que numero es mayor")
 Num1 = int(input("Por favor indique el primer numero: "))
 	
 Num2 = int(input("Por favor indique el segundo numero: "))
+	
+if Num1 > Num2:
+    print(Num1, "Es mayor que ", Num2)
+    
+elif Num1 < Num2:
+	print(Num1, "Es menor que ", Num2)
+	
+elif Num1 == Num2:
+	print(Num1, "Y", Num2, "son iguales")
+
