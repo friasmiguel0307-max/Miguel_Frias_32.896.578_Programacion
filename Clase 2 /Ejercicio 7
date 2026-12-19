@@ -1,1 +1,15 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Calculadora de descuento")
+	
+Precio = int(input("Indique el precio del producto: "))
+
+Descuento = int(input("Indique el descuento: "))
+
+if Descuento > 100 or Descuento < 0:
+	print("Descuento no valido")
+
+else:
+	Descuento = Precio * (Descuento / 100)
+	PrecioTtl = Precio - Descuento
+	print("El precio Final es de ", PrecioTtl)
