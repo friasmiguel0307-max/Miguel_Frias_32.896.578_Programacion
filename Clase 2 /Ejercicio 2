@@ -1,1 +1,13 @@
+2_Area de un triángulo 
 
+#Miguel Frias C.I: 32.896.578
+
+print("     Area de un triangulo     ")
+
+Base = int(input("Por favor indique cuantos cm mide la base del triangulo:  "))
+
+Altura = int(input("Por favor, indique cuantos cm mide la altura del triangulo: "))
+
+Area = (Base * Altura) / 2
+
+print("El area de su triangulo es de ", Area,"cm")
