@@ -1,1 +1,22 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Promedio de notas")
+
+Nota1 = int(input("Escriba la primera nota en una escala del 1 al 20: "))
+
+if Nota1 > 20 or Nota1 < 0:
+	print("Error en la nota ")
+	
+Nota2 = int(input("Escriba la segunda nota en una escala del 1 al 20: "))
+
+if Nota2 > 20 or Nota2 < 0:
+	print("Error en la nota ")
+
+Nota3 = int(input("Escriba la tercera nota en una escala del 1 al 20: "))
+
+if Nota3 > 20 or Nota3 < 0:
+	print("Error en la nota ")
+
+Promedio = (Nota1 + Nota2 + Nota3) / 3
+
+print("Tu promedio de notas es de ", Promedio)
