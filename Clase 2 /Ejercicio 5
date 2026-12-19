@@ -1,1 +1,7 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Calcular que numero es mayor")
+	
+Num1 = int(input("Por favor indique el primer numero: "))
+	
+Num2 = int(input("Por favor indique el segundo numero: "))
