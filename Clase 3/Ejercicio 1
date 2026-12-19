@@ -1,1 +1,32 @@
+#Miguel Frías C.I: 32.896.578
+import random as r
 
+num_aleatorio = 0
+Num = 0
+while True:
+	num_aleatorio = r.randint(1, 100)
+	try:
+		Num = int(input("Adivina el numero del 1 al 100 "))
+	except ValueError as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	
+	if Num > num_aleatorio:
+		print("El numero es menor")
+	
+	elif Num < num_aleatorio:
+		print("El numero es mayor")
+	
+	elif Num == num_aleatorio:
+		print("Ganaste")
+	
+	try:
+		Resp = int(input("Desea salir del programa? \n1.Si \n2.No: "))
+	except Exception as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	if Resp == 1:
+		break
+			
+	elif Resp == 2:
+		print("Volviendo...\n ")
