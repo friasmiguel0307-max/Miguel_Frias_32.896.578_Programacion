@@ -1,1 +1,11 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Calculadora de indice de masa corporal")
+
+Peso = int(input("Indique su peso: "))
+
+Altura = float(input("Indique su altura (Metros): "))
+
+IMC = Peso / (Altura ** 2)
+
+print("Tu indice de masa corporal es de ", IMC)
