@@ -1,1 +1,11 @@
+3_Conversion de temperatura 
 
+#Miguel Frias C.I: 32.896.578
+
+print("Conversion de temperatura")
+
+Celsius = int(input("Por favor indique los grados Celsius a convertir:  "))
+
+Fahrenheit = (Celsius * 9/5) + 32
+
+print(Celsius, "Grados celsius son ", Fahrenheit, "grados fahrenheit")
