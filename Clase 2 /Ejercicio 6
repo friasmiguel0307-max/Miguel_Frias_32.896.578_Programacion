@@ -1,1 +1,12 @@
+#Miguel Frias C.I: 32.896.578
+
+print("Verificador de año bisiesto")
+
+Año = int(input("Por favor, escriba el año que quiere comprobar: "))
+
+if Año % 4 == 0 and Año % 100 != 0 or Año % 400 == 0:
+	print("Este año es bisiesto")
+	
+else:
+	print("Este año no es bisiesto")
 
