@@ -1,1 +1,38 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Calculadora de factorial")
+
+Num = 0
+Fac = 0
+NumF = 0
+
+while True:
+	try:
+		Num = int(input("Por favor, elija el numero que quiera factorizar: "))
+	except ValueError as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	NumF = Num
+	Fac = Num - 1
+	
+	if Num > 0:
+		while Fac != 1:
+			NumF = NumF  *  Fac
+			Fac -= 1
+			
+		print("El factorial de ", Num, "Es", NumF)
+	
+	elif Num <= 0:
+		print("Por favor, intente con un numero positivo")
+	
+	try:
+		Resp = int(input("Desea salir del programa? \n1.Si \n2.No: "))
+	except ValueError as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	if Resp == 1:
+		break
+			
+	elif Resp == 2:
+		input("Presione enter para volver: ")
+	
