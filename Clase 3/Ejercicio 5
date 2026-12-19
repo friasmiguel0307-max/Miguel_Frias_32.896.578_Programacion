@@ -1,1 +1,40 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Validar contraseña\n")
+print("La contraseña debe tener \nAl menos 8 caracteres \n1 letra mayuscula \n1 letra minuscula \n1 numero \n1 caracter especial")
+try:
+	Cont = input("Inserte su contraseña: ")
+	print()
+	May = False
+	Min = False
+	Dig = False
+	Esp = False
+	Ncar = 0
+	while Ncar < len(Cont):
+		Car = Cont[Ncar]
+		if Car.isupper():
+			May = True
+		elif Car.islower():
+			Min = True
+		elif Car.isdigit():
+			Dig = True
+		elif not Car.isalnum():
+			Esp = True
+		Ncar += 1
+				
+	if len(Cont) >= 8 and May == True and Min == True and Dig == True and Esp == True:
+		print("La contraseña cumple los requisitos")
+	else:
+		print("Error, contraseña no valida\n")
+		if len(Cont) < 8:
+			print("Faltan caracteres")
+		if May == False:
+			print("No tiene mayusculas")
+		if Min == False:
+			print("No tiene minusculas")
+		if Dig == False:
+			print("No tiene numeros")
+		if Esp == False:
+			print("No tiene caracteres especiales")
+except ValueError as error:
+	print(f"\nError: inesperado {error}")
