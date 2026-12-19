@@ -1,1 +1,25 @@
+#Miguel Frias C.I: 32.896.578
 
+print("Piramide de numeros")
+Num = 0
+while True:
+	try:
+		Num = int(input("Escriba el numero de la piramide: "))
+	except Exception as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	for Pir in range(1, Num + 1):
+		for Pir2 in range(1, Pir + 1):
+			print(Pir2, end= " ")
+		print()
+		
+	try:
+		Resp = int(input("Desea salir del programa? \n1.Si \n2.No: "))
+	except Exception as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	if Resp == 1:
+		break
+			
+	elif Resp == 2:
+		print("Volviendo...\n ")
