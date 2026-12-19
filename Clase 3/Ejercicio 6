@@ -1,1 +1,28 @@
-
+#Miguel Frias C.I: 32.896.578
+print("Contador de vocales")
+try:
+	Frase = str(input(f"Escriba una frase: "))
+except ValueError as error:
+	print(f"\nError: inesperado {error}")
+	
+Voc = "aeiouAEIOUáéíóúÁÉÍÓÚ"
+NLet = 0
+NVoc = 0
+while True:
+	while NLet < len(Frase):
+		Let = Frase[NLet]
+		if Let in Voc:
+			NVoc += 1
+		NLet += 1
+	print("Tu frase tiene ", NVoc, "vocales")
+	
+	try:
+		Resp = int(input("Desea salir del programa? \n1.Si \n2.No: "))
+	except Exception as error:
+		print(f"\nError: inesperado {error}")
+		continue
+	if Resp == 1:
+		break
+			
+	elif Resp == 2:
+		print("Volviendo...\n ")
